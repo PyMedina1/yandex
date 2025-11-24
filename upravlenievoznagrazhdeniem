@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yandex.Team | Карьера и Культура</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+       .yandex-red { color: #fc3f1d; }
+       .bg-yandex-red { background-color: #fc3f1d; }
+       .yandex-yellow { background-color: #fccc00; }
+       .hero-gradient { background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold tracking-tight">Яндекс<span class="yandex-red">.Команда</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#dna" class="text-gray-600 hover:text-gray-900">ДНК</a>
+                    <a href="#rewards" class="text-gray-600 hover:text-gray-900">Total Rewards</a>
+                    <a href="#growth" class="text-gray-600 hover:text-gray-900">Развитие</a>
+                    <a href="#process" class="text-gray-600 hover:text-gray-900">Процессы</a>
+                    <button class="bg-black text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">Войти в интранет</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient pt-20 pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                Создавай технологии,<br>которые <span class="bg-clip-text text-transparent bg-gradient-to-r from-red-500 to-orange-500">меняют жизнь</span>.
+            </h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-10">
+                Мы ценим интеллект, свободу и честность. Присоединяйся к команде, где код имеет значение.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-12">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="text-3xl font-bold yandex-red">5.4 млн</div>
+                    <div class="text-sm text-gray-500 mt-1">Акций выделено на мотивацию (2024)</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="text-3xl font-bold text-gray-900">100%</div>
+                    <div class="text-sm text-gray-500 mt-1">Покрытие ДМС с первого дня</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="text-3xl font-bold text-gray-900">28+30</div>
+                    <div class="text-sm text-gray-500 mt-1">Дней отпуска + оплачиваемый больничный</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="text-3xl font-bold text-gray-900">0</div>
+                    <div class="text-sm text-gray-500 mt-1">Бюрократии в технических решениях</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="dna" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Наша ДНК</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Мы строим культуру на принципах транслокальности и радикальной честности.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Транслокальность</h3>
+                    <p class="text-gray-600">Мы не копируем глобальные шаблоны. Мы создаем продукты, уважающие язык и законы конкретного рынка. Твой код решает реальные задачи в локальном контексте.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Этический код</h3>
+                    <p class="text-gray-600">Мы никогда не создаем сервисы-казино и не зарабатываем на обмане. Данные пользователей (паспорта, переписки) — это святое, доступ к ним жестко ограничен.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Горизонтальность</h3>
+                    <p class="text-gray-600">Здесь принято договариваться, а не приказывать. Если что-то не так — иди к лиду. Кулуарные игры не приветствуются, карьера строится на метриках.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rewards" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">Total Rewards: Больше чем зарплата</h2>
+                <p class="text-gray-400 mt-4">Мы инвестируем в твое будущее и комфорт настоящего.</p>
+            </div>
+
+            <div class="flex justify-center mb-10" id="tabs-container">
+                <button onclick="switchTab('finance')" id="btn-finance" class="px-6 py-2 rounded-l-full bg-white text-gray-900 font-medium transition">Финансы & Акции</button>
+                <button onclick="switchTab('lifestyle')" id="btn-lifestyle" class="px-6 py-2 rounded-r-full bg-gray-800 text-gray-400 font-medium hover:bg-gray-700 transition">Лайфстайл & Забота</button>
+            </div>
+
+            <div id="content-finance" class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-green-500/20 flex items-center justify-center text-green-400 font-bold">$</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Опционная программа (RSU)</h4>
+                            <p class="text-gray-400 text-sm mt-1">Ты — совладелец. Акции начисляются через закрытую подписку (администратор ООО «ЕСОП СПВ»). Вестинг (vesting) превращает их в реальный капитал.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-blue-500/20 flex items-center justify-center text-blue-400 font-bold">G</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Система грейдов</h4>
+                            <p class="text-gray-400 text-sm mt-1">Прозрачная лестница (например, G15–G17). Рост дохода привязан к квалификации, а не к выслуге лет.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold">+</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Sign-on Bonus</h4>
+                            <p class="text-gray-400 text-sm mt-1">Приветственный бонус для редких специалистов и при релокации.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                    <h3 class="text-2xl font-bold mb-4">Факт</h3>
+                    <p class="text-lg leading-relaxed">
+                        В 2024 году Яндекс утвердил эмиссию <span class="text-yellow-400 font-bold">5.4 миллиона акций</span> (эквивалент 15 млрд руб.) специально для программы мотивации. Это наши «золотые наручники», которые выгодно носить.
+                    </p>
+                </div>
+            </div>
+
+            <div id="content-lifestyle" class="hidden grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-red-500/20 flex items-center justify-center text-red-400">♥</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Здоровье №1</h4>
+                            <p class="text-gray-400 text-sm mt-1">100% оплата ДМС для тебя + скидки для семьи. Собственный медицинский кабинет (On-Site Clinic) прямо в офисе.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-yellow-500/20 flex items-center justify-center text-yellow-400">🍔</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Питание</h4>
+                            <p class="text-gray-400 text-sm mt-1">Компенсация питания до <span class="text-white font-bold">9 700 ₽</span> в месяц. Бесплатные завтраки, снеки и кофе-поинты.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 rounded bg-indigo-500/20 flex items-center justify-center text-indigo-400">🧠</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Mental Health</h4>
+                            <p class="text-gray-400 text-sm mt-1">Программа EAP (психологи, юристы, финансы). Проект «Ясный ум» (нейрогимнастика).</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                    <h3 class="text-2xl font-bold mb-4">Офис как город</h3>
+                    <p class="text-lg leading-relaxed mb-4">
+                       Мы убрали бытовые проблемы, чтобы ты думал о коде. Спортзал, душевые, музыкальные комнаты и помощь с жильем — всё внутри экосистемы.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="growth" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <span class="inline-block py-1 px-3 rounded-full bg-black text-white text-xs font-bold mb-4">EDUCATION</span>
+                    <h2 class="text-3xl font-bold mb-6">ШАД: Наш собственный «Гарвард»</h2>
+                    <p class="text-gray-600 mb-6">Школа Анализа Данных — это бесплатная двухгодичная магистратура по Data Science и ML. Попасть сюда сложнее, чем в вуз, но результат того стоит.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-700">
+                            <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Вступительные: Высшая математика + Алгоритмы
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Жесткий отбор в 3 этапа
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Преподаватели — действующие разработчики Яндекса
+                        </li>
+                    </ul>
+                    <a href="#" class="text-red-600 font-semibold hover:underline">Узнать про экзамены →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-l-4 border-yellow-400">
+                    <h3 class="text-2xl font-bold mb-4">Стань звездой на YaTalks</h3>
+                    <p class="text-gray-600 mb-6">
+                        Мы делаем из сотрудников героев индустрии. Выступай на <strong>YaTalks</strong> или снимайся в мини-сериалах <strong>Yet Another Conference (YaC)</strong>. Твой личный бренд растет вместе с капитализацией компании.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="bg-gray-100 p-4 rounded text-center">
+                            <span class="block text-xl font-bold">Backend</span>
+                            <span class="text-xs text-gray-500">Track</span>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded text-center">
+                            <span class="block text-xl font-bold">ML & AI</span>
+                            <span class="text-xs text-gray-500">Track</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-12">Как мы оцениваем успех: Performance Review</h2>
+            
+            <div class="relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-gray-200 -z-10 transform -translate-y-1/2"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="bg-white p-4">
+                        <div class="w-12 h-12 mx-auto bg-gray-900 text-white rounded-full flex items-center justify-center font-bold text-xl mb-4">1</div>
+                        <h4 class="font-bold">Цели</h4>
+                        <p class="text-sm text-gray-500">Амбициозные задачи на полгода</p>
+                    </div>
+                    <div class="bg-white p-4">
+                        <div class="w-12 h-12 mx-auto bg-yandex-yellow rounded-full flex items-center justify-center font-bold text-xl mb-4 text-gray-900">2</div>
+                        <h4 class="font-bold">360° Review</h4>
+                        <p class="text-sm text-gray-500">Оценка коллегами, командой и смежниками</p>
+                    </div>
+                    <div class="bg-white p-4">
+                        <div class="w-12 h-12 mx-auto bg-gray-900 text-white rounded-full flex items-center justify-center font-bold text-xl mb-4">3</div>
+                        <h4 class="font-bold">Калибровка</h4>
+                        <p class="text-sm text-gray-500">Исключение субъективизма</p>
+                    </div>
+                    <div class="bg-white p-4">
+                        <div class="w-12 h-12 mx-auto bg-green-500 text-white rounded-full flex items-center justify-center font-bold text-xl mb-4">4</div>
+                        <h4 class="font-bold">Reward</h4>
+                        <p class="text-sm text-gray-500">Грейд ↑ Зарплата ↑ Новые опционы</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-blue-50 p-6 rounded-lg text-left inline-block">
+                <p class="text-blue-900 font-medium">
+                    <span class="font-bold text-xl mr-2">ℹ️</span>
+                    В Яндексе принято: если менеджер токсичен, система "360 градусов" это выявит. Мы защищаем профессионалов от произвола.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-2xl font-bold text-white tracking-tight">Яндекс<span class="text-red-500">.Команда</span></span>
+                <p class="mt-2 text-sm">Найдется все. И работа мечты тоже.</p>
+            </div>
+            <div class="flex space-x-6 text-sm">
+                <a href="#" class="hover:text-white">Code of Business Ethics</a>
+                <a href="#" class="hover:text-white">Investor Relations</a>
+                <a href="#" class="hover:text-white">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function switchTab(tabName) {
+            // Logic for switching content
+            const financeContent = document.getElementById('content-finance');
+            const lifestyleContent = document.getElementById('content-lifestyle');
+            const btnFinance = document.getElementById('btn-finance');
+            const btnLifestyle = document.getElementById('btn-lifestyle');
+
+            if (tabName === 'finance') {
+                financeContent.classList.remove('hidden');
+                lifestyleContent.classList.add('hidden');
+                
+                // Styling buttons
+                btnFinance.classList.add('bg-white', 'text-gray-900');
+                btnFinance.classList.remove('bg-gray-800', 'text-gray-400');
+                btnLifestyle.classList.add('bg-gray-800', 'text-gray-400');
+                btnLifestyle.classList.remove('bg-white', 'text-gray-900');
+            } else {
+                financeContent.classList.add('hidden');
+                lifestyleContent.classList.remove('hidden');
+
+                // Styling buttons
+                btnLifestyle.classList.add('bg-white', 'text-gray-900');
+                btnLifestyle.classList.remove('bg-gray-800', 'text-gray-400');
+                btnFinance.classList.add('bg-gray-800', 'text-gray-400');
+                btnFinance.classList.remove('bg-white', 'text-gray-900');
+            }
+        }
+    </script>
+</body>
+</html>
+
